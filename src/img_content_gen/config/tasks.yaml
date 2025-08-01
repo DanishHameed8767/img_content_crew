@@ -1,0 +1,45 @@
+image_description_task:
+  description: >
+    Use the base64-encoded image provided by the tool to generate a vivid, detailed description 
+    of the image content. Focus on what’s actually in the image — products, people, setting, and style.
+  expected_output: >
+    A rich, accurate description of what’s visually in the base64 image — not based on assumptions from the URL.
+  agent: image_analyst
+
+
+ad_copy_generation_task:
+  description: >
+    Using the detailed image analysis of the product at {image_url}, create a comprehensive, 
+    emotionally engaging long-form product description (500-700 words) that tells a compelling brand story. 
+    The copy should:
+    - Open with a powerful hook that addresses the customer's pain points
+    - Position the product as the ideal solution using benefit-driven language
+    - Include detailed feature explanations with real-world applications
+    - Incorporate sensory language to create vivid mental imagery
+    - Develop a strong brand narrative with consistent voice and tone
+    - Include social proof elements and technical specifications
+    - End with a persuasive call-to-action
+  expected_output: >
+    A professionally formatted product description in markdown containing:
+    # [Product Name] - [Key Benefit Statement]
+    
+    ## The Problem We Solve
+    [Address customer pain points in 2-3 paragraphs]
+    
+    ## Why [Product Name] is Your Solution
+    [Benefit-focused storytelling with emotional appeal]
+    
+    ### Key Features & Real-World Benefits
+    - Feature 1: [Description with application scenarios]
+    - Feature 2: [Description with application scenarios]
+    - Feature 3: [Description with application scenarios]
+    
+    
+    ## What Our Customers Say
+    [3-5 authentic testimonial snippets]
+    
+    ## Your Satisfaction Guaranteed
+    [Warranty/return policy with risk-reversal language]
+    
+    ## [Strong CTA] - [Urgency element]
+  agent: marketing_strategist
